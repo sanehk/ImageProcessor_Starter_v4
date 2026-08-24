@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Application"><UniqueIdentifier>{72E8776F-C2A0-49E4-8D23-19360005F689}</UniqueIdentifier></Filter>
+    <Filter Include="Dialog"><UniqueIdentifier>{9FA126A2-A5D6-4351-B819-A4828754465F}</UniqueIdentifier></Filter>
+    <Filter Include="Model"><UniqueIdentifier>{D9B253C6-185C-464B-B2AC-13E94564BB01}</UniqueIdentifier></Filter>
+    <Filter Include="Geometry"><UniqueIdentifier>{2E13FF03-6882-4488-93D8-FE51823DB0A0}</UniqueIdentifier></Filter>
+    <Filter Include="Drawing"><UniqueIdentifier>{E06F811E-9C86-4B23-89E8-C32DB58E4A80}</UniqueIdentifier></Filter>
+    <Filter Include="Resource Files"><UniqueIdentifier>{A8099ACD-D322-4FA1-A657-C3B1DA348586}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Application\ThreeCircleDemo.cpp"><Filter>Application</Filter></ClCompile>
+    <ClCompile Include="Dialog\ThreeCircleDemoDlg.cpp"><Filter>Dialog</Filter></ClCompile>
+    <ClCompile Include="Drawing\CircleDrawing.cpp"><Filter>Drawing</Filter></ClCompile>
+    <ClCompile Include="Geometry\CircleGeometry.cpp"><Filter>Geometry</Filter></ClCompile>
+    <ClCompile Include="Model\CircleModel.cpp"><Filter>Model</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Application\framework.h"><Filter>Application</Filter></ClInclude>
+    <ClInclude Include="Application\ThreeCircleDemo.h"><Filter>Application</Filter></ClInclude>
+    <ClInclude Include="Dialog\ThreeCircleDemoDlg.h"><Filter>Dialog</Filter></ClInclude>
+    <ClInclude Include="Drawing\CircleDrawing.h"><Filter>Drawing</Filter></ClInclude>
+    <ClInclude Include="Geometry\CircleGeometry.h"><Filter>Geometry</Filter></ClInclude>
+    <ClInclude Include="Model\CircleModel.h"><Filter>Model</Filter></ClInclude>
+    <ClInclude Include="Resources\resource.h"><Filter>Resource Files</Filter></ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Resources\ThreeCircleDemo.rc"><Filter>Resource Files</Filter></ResourceCompile>
+  </ItemGroup>
+</Project>
